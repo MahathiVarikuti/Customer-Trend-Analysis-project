@@ -1,0 +1,8 @@
+task,model,cv_roc_auc,cv_accuracy,holdout_roc_auc,holdout_accuracy,cv_r2,cv_mae_purchases
+churn classification,Baseline (majority class),0.5,0.559,0.5,0.559,,
+churn classification,Logistic regression,0.489,0.51,0.496,0.533,,
+churn classification,KNN (k=25),0.489,0.523,0.521,0.544,,
+churn classification,Random forest,0.481,0.545,0.506,0.545,,
+engagement regression,Mean baseline,,,,,-0.0,12.479
+engagement regression,Linear regression,,,,,-0.023,12.56
+engagement regression,Random forest,,,,,-0.023,12.59

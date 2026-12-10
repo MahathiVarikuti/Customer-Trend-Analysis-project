@@ -1,0 +1,6 @@
+segment,customers,avg_purchase,avg_review_rating,subscription_rate,avg_previous_purchases,avg_churn_probability,avg_predicted_engagement
+Segment 1 (spend rank),812,78.627,4.204,0.271,27.046,0.454,25.991
+Segment 2 (spend rank),748,76.063,3.12,0.263,15.493,0.442,24.957
+Segment 3 (spend rank),742,62.699,3.956,0.272,39.699,0.439,25.045
+Segment 4 (spend rank),738,42.565,4.224,0.264,13.092,0.434,24.904
+Segment 5 (spend rank),860,40.006,3.285,0.278,30.467,0.443,25.708
