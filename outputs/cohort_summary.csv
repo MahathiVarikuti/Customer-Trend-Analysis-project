@@ -1,0 +1,4 @@
+history_cohort,customers,subscription_rate,avg_spend,total_revenue,churn_proxy_rate
+New,83,0.181,58.47,4853,0.446
+Returning,701,0.241,60.929,42711,0.447
+Loyal,3116,0.279,59.537,185517,0.439
